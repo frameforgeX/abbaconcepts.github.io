@@ -33,7 +33,10 @@
 <main>
 <!-- Hero -->
 <section class="hero">
-  <img src="assets/hero-bg.jpg" alt="" aria-hidden="true" class="hero-bg" />
+  <video class="hero-bg hero-video" autoplay muted loop playsinline poster="assets/hero-bg.jpg" aria-hidden="true" tabindex="-1">
+    <source src="assets/hero-motion.mp4" type="video/mp4">
+  </video>
+  <img src="assets/hero-bg.jpg" alt="" aria-hidden="true" class="hero-bg hero-fallback" />
   <div class="hero-overlay"></div>
   <div class="container hero-inner">
     <h1>Find Your Next<br><span class="accent">Creative Service</span></h1>
